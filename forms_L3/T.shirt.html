@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>T-shirt-form-Exercises</title>
+</head>
+
+<body>
+  </head>
+
+  <body>
+
+    <form method="POST" action="https://form-reader.netlify.app/.netlify/functions/formReader">
+
+
+      <h1>T-Shirt Order Form</h1>
+
+      <fieldset>
+        <label for="title">Title</label>
+        <select id="title" name="title">
+          <option value="" Please choose></option>\
+          <option value="mr">Mr</option>
+          <option value="mrs">Mrs</option>
+          <option value="ms">Ms</option>
+          <option value="dr">Dr</option>
+          <option value="other">Other</option>
+        </select>
+      </fieldset>
+
+      <div>
+        <label for="firstName">First Name</label>
+        <input type="text" id="firstname" name="firstName" required>
+      </div>
+
+      <div>
+        <label for="lastname">Last Name</label>
+        <input type="text" id="lastname" name="secondName" required>
+      </div>
+
+      <div>
+        <label for="Email">Email address</label>
+        <input type="email" id="Email" name="Email" required>
+      </div>
+
+      <div>
+        <label for="Phone">Phone number</label>
+        <input type="phone" id="phone" name="phone" required>
+      </div>
+
+      <div>
+        <label for="address">Address</label>
+        <input type="textarea" id="address" name="address" required>
+      </div>
+
+      <fieldset>
+        <!-- This is used to nested to show sub choices -->
+        <legend>Size</legend>
+
+        <label for="xs">Extra Small
+          <input type="radio" name="size" value="xs" required>
+        </label>
+
+        <label for="small">Small
+          <input type="radio" name="size" value="s" required>
+        </label>
+
+        <label for="medium">Medium
+          <input type="radio" name="size" value="m" required>
+        </label>
+
+        <label for="label">Large
+          <input type="radio" name="size" value="l" required>
+        </label>
+
+        <label for="xl">Extra Large
+          <input type="radio" name="size" value="xl" required>
+        </label>
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Gender</legend>
+
+        <label for="male">
+          <input type="radio" name="gender" value="m" required>
+          Male
+        </label>
+
+        <label for="Female">
+          <input type="radio" name="gender" value="f" required>
+          Female
+        </label>
+
+        <label for="other">
+          <input type="radio" name="gender" value="other" required>
+          Other
+        </label>
+
+        <fieldset>
+          <legend>Pattern(Choose any)</legend>
+          <label for="Back print">
+            <input type="checkbox" name="pattern" value="back-print">
+            Back print
+          </label>
+          <label for="front-print">
+            <input type="checkbox" name="pattern" value="front-print">
+            Front print
+          </label>
+        </fieldset>
+
+        <div>
+          <label for="deliveredDate">Delivered Date</label>
+          <input type="date" id="deliveredDate" name="deliveredDate" required>
+        </div>
+
+      </fieldset>
+      <div>
+        <button type="reset">Reset</button>
+        <button type="submit">Submit</button>
+      </div>
+
+    </form>
+  </body>
+
+</html>
+</body>
+
+</html>
